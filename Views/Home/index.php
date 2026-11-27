@@ -12,8 +12,7 @@
     <hr>
     <nav>
         <ul>
-            <!-- aqui van los links a tus modulos, ej: -->
-            <!-- <li><a href="<?= BASE_URL ?>productos">Gestionar Productos</a></li> -->
+            <li><a href="<?= BASE_URL ?>Productos">Catálogo de Productos (Filtros EAV con AJAX)</a></li>
         </ul>
     </nav>
 </body>
