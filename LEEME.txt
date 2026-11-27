@@ -1,0 +1,13 @@
+PROYECTO EN BLANCO - MVC + ORM (DAW II)
+
+1. Copiar la carpeta proyecto-php-mvc a C:\xampp\htdocs\
+2. Encender Apache y MySQL en XAMPP
+3. Crear la base de datos en phpMyAdmin y poner su nombre en Config/Config.php (DB_NAME)
+4. Si la carpeta tiene otro nombre, cambiar BASE_URL en Config/Config.php
+5. Abrir http://localhost/proyecto-php-mvc/  -> debe salir "Bienvenido"
+   Probar http://localhost/proyecto-php-mvc/loquesea -> debe salir ERROR 404
+
+Para un modulo nuevo (ej. productos):
+ - Models/ProductosModel.php       (extends Model, $this->table = "productos")
+ - Controllers/ProductosController.php (extends Controller)
+ - Views/Productos/index.php, ver.php, crear.php, editar.php
